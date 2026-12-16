@@ -87,4 +87,54 @@ pip install -r requirements.txt
 
 ## 🚀 Run the Application
 
-Start the
+Start the FastAPI server using:
+
+```bash
+python -m uvicorn main:app --reload
+```
+
+The application will run at:
+
+```text
+http://127.0.0.1:8000
+```
+
+## 📖 API Documentation
+
+FastAPI provides interactive API documentation through Swagger UI.
+
+Open the following URL in your browser:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+Use the `/predict` endpoint to provide property details and receive the predicted house price.
+
+## 📈 Sample API Response
+
+```json
+{
+  "predicted_house_price_lakhs": 85.50
+}
+```
+
+*Note: This is an illustrative response.*
+
+## 💡 Key Highlights
+
+- Machine Learning model integration.
+- Real-time house price prediction.
+- REST API development using FastAPI.
+- Interactive API testing using Swagger UI.
+- Model serialization using Joblib.
+
+## 👩‍💻 Author
+
+**Ramya Dubakula**
+
+GitHub: [ramyadubakula03](https://github.com/ramyadubakula03)
+
+---
+
+⭐ If you find this project useful, feel free to star the repository!
